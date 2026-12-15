@@ -41,8 +41,10 @@
     "typescript": "5.4.5"
   },
   "resolutions": {
-    "**/@ethersproject/providers/ws": "8.21.0",
-    "**/cacache/glob": "14.0.4"
+    "**/@ethersproject/providers/ws": "8.23.1",
+    "**/ethers/ws": "8.23.1",
+    "**/viem/ws": "8.23.1",
+    "**/bin-check/execa/cross-spawn": "6.0.10"
   },
   "lint-staged": {
     "*.ts": ["biome check"],
