@@ -72,7 +72,7 @@ jobs:
 
       - name: Install dependencies
         run: |
-          npx node-gyp@12.2.0 install
+          npx node-gyp@13.2.0 install
           yarn install
 
       - name: Run build

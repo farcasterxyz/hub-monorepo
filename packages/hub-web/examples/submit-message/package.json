@@ -17,6 +17,6 @@
     "typescript": "5.9.3"
   },
   "resolutions": {
-    "**/viem/ws": "8.21.0"
+    "**/viem/ws": "8.23.1"
   }
 }

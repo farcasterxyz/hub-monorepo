@@ -21,6 +21,7 @@
   },
   "resolutions": {
     "protobufjs": "7.6.6",
-    "@grpc/grpc-js": "1.13.7"
+    "@grpc/grpc-js": "1.13.7",
+    "**/viem/ws": "8.23.1"
   }
 }

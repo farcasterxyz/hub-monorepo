@@ -48,7 +48,7 @@
     "biome-config-custom": "*",
     "ethers": "6.17.0",
     "ethers5": "npm:ethers@5.8.0",
-    "node-gyp": "12.2.0",
+    "node-gyp": "13.2.0",
     "prettier-config-custom": "*",
     "ts-proto": "1.181.2"
   }
